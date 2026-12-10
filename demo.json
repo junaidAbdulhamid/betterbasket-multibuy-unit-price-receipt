@@ -1,0 +1,7 @@
+{
+  "pack_count": 1,
+  "offers": [
+    {"id":"maple-market","product":"plain-oats","currency":"USD","unit":"g","pack_amount":500,"base_cents":300,"promo":{"min_packs":2,"bundle_cents":500,"eligibility":"public"}},
+    {"id":"cedar-market","product":"plain-oats","currency":"USD","unit":"g","pack_amount":500,"base_cents":280,"promo":null}
+  ]
+}
